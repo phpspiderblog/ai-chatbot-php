@@ -33,3 +33,5 @@ A small PHP chatbot that calls the OpenAI Responses API from a `chat.php` endpoi
 - `config.example.php` shows the optional local config format.
 
 Keep `config.php` private. It contains your API key.
+
+For more updates [https://phpspiderblog.com]
